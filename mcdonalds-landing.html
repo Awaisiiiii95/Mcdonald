@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Your $100 McDonald's Gift Code</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: #fff;
+    color: #111;
+    min-height: 100vh;
+    padding: 0 0 60px;
+  }
+
+  header {
+    padding: 18px 32px;
+    border-bottom: 1px solid #f0f0f0;
+  }
+
+  .mcd-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .mcd-logo svg { width: 36px; height: 36px; }
+
+  .mcd-logo span {
+    font-size: 13px;
+    font-weight: 600;
+    color: #222;
+    letter-spacing: 0.02em;
+  }
+
+  .container {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 48px 20px 0;
+    text-align: center;
+  }
+
+  .badge {
+    display: inline-block;
+    border: 1.5px solid #FFC72C;
+    border-radius: 999px;
+    padding: 5px 18px;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #FFC72C;
+    margin-bottom: 22px;
+  }
+
+  h1 {
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.15;
+    color: #111;
+    margin-bottom: 32px;
+  }
+
+  h1 span { color: #FFC72C; }
+
+  .guide-card {
+    background: #f7f7f7;
+    border-radius: 16px;
+    padding: 24px 28px;
+    text-align: left;
+    margin-bottom: 24px;
+  }
+
+  .guide-title {
+    font-size: 17px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .guide-title span { font-size: 18px; }
+
+  .guide-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 0;
+    font-size: 15px;
+    color: #333;
+  }
+
+  .guide-item:not(:last-child) {
+    border-bottom: 1px solid #ececec;
+  }
+
+  .check-icon {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+  }
+
+  .cta-btn {
+    display: block;
+    width: 100%;
+    background: #FFC72C;
+    color: #111;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    padding: 19px;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    margin-bottom: 14px;
+    transition: background 0.18s, transform 0.12s;
+    letter-spacing: 0.01em;
+  }
+
+  .cta-btn:hover {
+    background: #f0b800;
+    transform: scale(1.01);
+  }
+
+  .cta-meta {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    margin-bottom: 28px;
+    font-size: 13px;
+    color: #888;
+    font-weight: 500;
+  }
+
+  .cta-meta span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .progress-card {
+    background: #f7f7f7;
+    border-radius: 16px;
+    padding: 22px 24px;
+    text-align: left;
+    margin-bottom: 40px;
+  }
+
+  .progress-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+  }
+
+  .progress-label {
+    font-size: 16px;
+    font-weight: 700;
+    color: #111;
+  }
+
+  .progress-count {
+    font-size: 14px;
+    font-weight: 600;
+    color: #888;
+  }
+
+  .progress-bar-bg {
+    background: #e0e0e0;
+    border-radius: 999px;
+    height: 8px;
+    width: 100%;
+    margin-bottom: 10px;
+    overflow: hidden;
+  }
+
+  .progress-bar-fill {
+    background: #FFC72C;
+    height: 100%;
+    border-radius: 999px;
+    width: 20%;
+    transition: width 1s ease;
+  }
+
+  .progress-note {
+    font-size: 13.5px;
+    color: #888;
+    text-align: center;
+  }
+
+  .faq-section {
+    text-align: left;
+  }
+
+  .faq-section h2 {
+    font-size: 24px;
+    font-weight: 800;
+    color: #111;
+    margin-bottom: 18px;
+  }
+
+  .faq-item {
+    border: 1.5px solid #ececec;
+    border-radius: 14px;
+    margin-bottom: 10px;
+    overflow: hidden;
+  }
+
+  .faq-question {
+    width: 100%;
+    background: #fff;
+    border: none;
+    padding: 18px 20px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: #111;
+    text-align: left;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    transition: background 0.15s;
+  }
+
+  .faq-question:hover { background: #fafafa; }
+
+  .faq-arrow {
+    font-size: 18px;
+    color: #888;
+    transition: transform 0.25s;
+    flex-shrink: 0;
+  }
+
+  .faq-answer {
+    display: none;
+    padding: 0 20px 16px;
+    font-size: 14px;
+    color: #555;
+    line-height: 1.65;
+    border-top: 1px solid #f0f0f0;
+    padding-top: 14px;
+  }
+
+  .faq-item.open .faq-arrow { transform: rotate(180deg); }
+  .faq-item.open .faq-answer { display: block; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="mcd-logo">
+    <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="36" height="36" rx="8" fill="#FFC72C"/>
+      <path d="M8 27V11c0-2.2 1.3-3.5 3-3.5S13.8 9 14.5 11.5L18 22l3.5-10.5C22.2 9 23.3 7.5 25 7.5s3 1.3 3 3.5v16" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </svg>
+    <span>McDonald's</span>
+  </div>
+</header>
+
+<div class="container">
+
+  <div class="badge">Limited Time Offer</div>
+
+  <h1>Get Your <span>$100</span> McDonald's<br>Gift Code</h1>
+
+  <div class="guide-card">
+    <div class="guide-title">Quick Start Guide →</div>
+    <div class="guide-item">
+      <svg class="check-icon" viewBox="0 0 22 22" fill="none">
+        <circle cx="11" cy="11" r="10" stroke="#FFC72C" stroke-width="1.8"/>
+        <path d="M7 11.5l2.5 2.5 5.5-5.5" stroke="#FFC72C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Provide a real email address
+    </div>
+    <div class="guide-item">
+      <svg class="check-icon" viewBox="0 0 22 22" fill="none">
+        <circle cx="11" cy="11" r="10" stroke="#FFC72C" stroke-width="1.8"/>
+        <path d="M7 11.5l2.5 2.5 5.5-5.5" stroke="#FFC72C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Must complete at least 5 deals to get your code
+    </div>
+    <div class="guide-item">
+      <svg class="check-icon" viewBox="0 0 22 22" fill="none">
+        <circle cx="11" cy="11" r="10" stroke="#FFC72C" stroke-width="1.8"/>
+        <path d="M7 11.5l2.5 2.5 5.5-5.5" stroke="#FFC72C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Enjoy your meal!
+    </div>
+  </div>
+
+  <a href="https://trksy.org/aff_c?offer_id=1947&aff_id=155662" class="cta-btn" target="_blank" rel="noopener">Claim My Reward</a>
+
+  <div class="cta-meta">
+    <span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg>
+      Use on Any Purchase
+    </span>
+    <span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+      Instant Delivery
+    </span>
+  </div>
+
+  <div class="progress-card">
+    <div class="progress-header">
+      <span class="progress-label">Deal Completion</span>
+      <span class="progress-count" id="deal-count">1 of 5</span>
+    </div>
+    <div class="progress-bar-bg">
+      <div class="progress-bar-fill" id="progress-fill"></div>
+    </div>
+    <p class="progress-note" id="progress-note">Complete 4 more deals to unlock your $100 McDonald's gift code.</p>
+  </div>
+
+  <div class="faq-section">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        How do I claim my reward?
+        <span class="faq-arrow">⌄</span>
+      </button>
+      <div class="faq-answer">Click "Claim My Reward", provide your email address, and complete at least 5 deals. Once done, your $100 McDonald's gift code will be sent to your inbox instantly.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Is this offer really free?
+        <span class="faq-arrow">⌄</span>
+      </button>
+      <div class="faq-answer">Yes! This is a sponsored promotional offer. You simply need to complete 5 partner deals to unlock your free $100 McDonald's gift code. No hidden fees.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        How long does it take to receive my gift code?
+        <span class="faq-arrow">⌄</span>
+      </button>
+      <div class="faq-answer">Once you complete all required deals, your gift code will be delivered to your email address within minutes. Check your spam folder if you don't see it right away.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Can I use the gift code for any McDonald's purchase?
+        <span class="faq-arrow">⌄</span>
+      </button>
+      <div class="faq-answer">Yes, the $100 McDonald's gift code can be used for any purchase at participating McDonald's locations, including the app and in-store orders.</div>
+    </div>
+
+  </div>
+</div>
+
+<style>
+  .popup-container {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 9999;
+    pointer-events: none;
+  }
+  .popup {
+    background: #fff;
+    border: 1.5px solid #f0f0f0;
+    border-radius: 14px;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+    min-width: 260px;
+    max-width: 300px;
+    pointer-events: all;
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+    position: relative;
+  }
+  .popup.show { opacity: 1; transform: translateY(0); }
+  .popup-avatar {
+    width: 40px; height: 40px; border-radius: 50%;
+    background: #FFC72C;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 15px; font-weight: 700; color: #111; flex-shrink: 0;
+  }
+  .popup-text { flex: 1; }
+  .popup-name { font-size: 13.5px; font-weight: 700; color: #111; margin-bottom: 2px; }
+  .popup-msg { font-size: 12px; color: #666; line-height: 1.4; }
+  .popup-time { font-size: 11px; color: #bbb; white-space: nowrap; align-self: flex-start; margin-top: 2px; }
+  .popup-dot {
+    width: 8px; height: 8px; border-radius: 50%; background: #22c55e;
+    position: absolute; top: 10px; right: 12px;
+  }
+</style>
+
+<div class="popup-container" id="popup-container"></div>
+
+<script>
+  function toggleFaq(btn) {
+    const item = btn.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      document.getElementById('progress-fill').style.width = '20%';
+    }, 400);
+  });
+
+  const popups = [
+    { name: 'Sarah M.', location: 'Texas', emoji: '🎉', msg: "just claimed her $100 McDonald's gift code!", time: 'Just now' },
+    { name: 'James R.', location: 'Florida', emoji: '🍟', msg: 'just completed all 5 deals!', time: '1 min ago' },
+    { name: 'Ashley K.', location: 'California', emoji: '✅', msg: 'just received her reward!', time: '2 mins ago' },
+    { name: 'Mike T.', location: 'New York', emoji: '🔥', msg: "just claimed his $100 gift code!", time: 'Just now' },
+    { name: 'Jessica L.', location: 'Ohio', emoji: '🎁', msg: "just unlocked her McDonald's reward!", time: '1 min ago' },
+    { name: 'Tyler B.', location: 'Georgia', emoji: '💰', msg: 'just completed the offer successfully!', time: '3 mins ago' },
+    { name: 'Emily W.', location: 'Arizona', emoji: '🍔', msg: 'just got her free gift code!', time: 'Just now' },
+    { name: 'Carlos D.', location: 'Nevada', emoji: '🎉', msg: "just claimed his McDonald's reward!", time: '2 mins ago' },
+  ];
+
+  let index = 0;
+  const container = document.getElementById('popup-container');
+
+  function showPopup() {
+    const data = popups[index % popups.length];
+    index++;
+    const initials = data.name.split(' ').map(n => n[0]).join('');
+    const el = document.createElement('div');
+    el.className = 'popup';
+    el.innerHTML = `
+      <div class="popup-avatar">${initials}</div>
+      <div class="popup-text">
+        <div class="popup-name">${data.name} <span style="font-weight:400;color:#888;">from ${data.location}</span></div>
+        <div class="popup-msg">${data.emoji} ${data.msg}</div>
+      </div>
+      <div class="popup-time">${data.time}</div>
+      <div class="popup-dot"></div>
+    `;
+    container.appendChild(el);
+    requestAnimationFrame(() => requestAnimationFrame(() => el.classList.add('show')));
+    setTimeout(() => {
+      el.classList.remove('show');
+      setTimeout(() => el.remove(), 400);
+    }, 4000);
+  }
+
+  setTimeout(() => { showPopup(); setInterval(showPopup, 8000); }, 2000);
+</script>
+</body>
+</html>
